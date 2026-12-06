@@ -1,9 +1,0 @@
-(load "~/.emacs.d/my-keybindings.el")
-
-(load "~/.emacs.d/my-appearances(load "~/.emacs.d/my-editing.el")
-"").el")
-
-(load "~/.emacs.d/my-editings.el")
-
-(load "~/.emacs.d/my-functions.el")
-
