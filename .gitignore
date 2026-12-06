@@ -1,5 +1,7 @@
 auto-save-list/
 eln-cache/
+# Emacs backup files
+*~
 #  Auto save files
 \#*\#
 # Lock files
