@@ -6,3 +6,6 @@
 
 (load "~/.emacs.d/my-functions.el")
 
+(load "~/.emacs.d/my-programmings.el")
+
+

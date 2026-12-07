@@ -2,7 +2,7 @@
 (global-set-key (kbd "C-c f") 'find-file)
 (global-set-key (kbd "C-c d") 'delete-file)
 (global-set-key (kbd "C-c r") 'rename-file)
-(global-set-key (kbd "C-x c") 'delete-other-windows)
+(global-set-key (kbd "C-x r") 'delete-other-windows)
 (global-set-key (kbd "C-c a") 'beginning-of-buffer)
 (global-set-key (kbd "C-c e") 'end-of-buffer)
 (global-set-key (kbd "C-c s") 'save-buffer)
@@ -17,3 +17,7 @@
 
 (global-set-key (kbd "C-c n") 'my-open-line-below)
 
+
+
+(global-set-key (kbd "C-c u") 'my-move-line-up)
+(global-set-key (kbd "C-S-u") #'my-move-line-down)
