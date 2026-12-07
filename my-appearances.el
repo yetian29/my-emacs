@@ -67,5 +67,6 @@
 (show-paren-mode 1)
 
 (set-face-attribute 'show-paren-match nil
-                    :background "#434C5E"
+                    :background "#414258"
+                    :foreground "#D5D5E2"
                     :weight 'bold)
