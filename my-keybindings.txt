@@ -9,8 +9,8 @@ C-h t	  Open man page.
 C-x d	  If directory exist open dired, else make directory.
 C-x C-f   If file exist open file, else make file.
 M-x delete-file	  Delete file.
-M-x rename-file	  Rename file or directory.
-M-x delete-directory	 Delete directory.
+M-x rename-file	  (C-c r)Rename file or directory.
+M-x delete-directory	 (C-c d)Delete directory.
 C-x b			 Switch to buffer.
 
 ----------------------------Move manipulation-------------------------
@@ -28,18 +28,20 @@ C-x o	 Toggole the windows.
 M<- 	 Move to head file.
 M->	 Move to tail file.
 ------------------------------------------------------
-C-x C-s	  Save file.
+C-x C-s	  (C-c s) Save file.
 C-x u	  Undo.
-M-w 	  Copy.	 
-C-y 	  Pase.
-C-w	  Cut.
+M-w 	  (C-w) Copy.	 
+C-y 	  (C-v) Pase.
+C-w	  (C-c w) Cut.
 M-d	  Delete the word.
+C-c n	  Create newline next.
+C-c p	  Create newline previous.
 ----------------------Exit------------------
 C-g	  Cancel command.
 C-x k	  Kill buffer.
 C-x C-c	  Exit emacs.
-C-x 1     Close the other windows, only hold current working window.
+C-x 1     (C-x r)Close the other windows, only hold current working window.
 
-M-g g	  Go to a specified line
+M-g g	  (C-c g) Go to a specified line
 
 

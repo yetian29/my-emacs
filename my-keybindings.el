@@ -10,14 +10,10 @@
 (global-set-key (kbd "C-c w") 'kill-region)
 (global-set-key (kbd "C-v") 'yank)
 (global-set-key (kbd "C-S-d") 'kill-word)
-
 (global-set-key (kbd "C-c g") 'goto-line)
-
-(global-set-key (kbd "C-c p") 'my-open-line-above)
-
-(global-set-key (kbd "C-c n") 'my-open-line-below)
-
-
-
+(global-set-key (kbd "C-c p") 'my-create-newline-previous)
+(global-set-key (kbd "C-c n") 'my-create-newline-next)
 (global-set-key (kbd "C-c u") 'my-move-line-up)
-(global-set-key (kbd "C-S-u") #'my-move-line-down)
+(global-set-key (kbd "C-S-u") 'my-move-line-down)
+
+

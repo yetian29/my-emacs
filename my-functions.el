@@ -1,5 +1,5 @@
 
-(defun my-open-line-above ()
+(defun my-create-newline-previous ()
   "Insert a newline above the current line."
   (interactive)
   (beginning-of-line)
@@ -8,7 +8,7 @@
   (indent-according-to-mode)
   )
 
-(defun my-open-line-below ()
+(defun my-create-newline-next()
   "Insert a newline below the current line."
   (interactive)
   (end-of-line)
